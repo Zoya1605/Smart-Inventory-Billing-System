@@ -1,0 +1,7 @@
+product_id,name,category,unit_price,gst_rate,stock_quantity,reorder_level
+P101,Wireless Mechanical Keyboard,Electronics,2499.00,18.00,18,5
+P102,Ergonomic USB-C Mouse,Electronics,899.00,18.00,25,6
+P103,27-Inch IPS Monitor,Electronics,14500.00,18.00,4,5
+P104,A4 Spiral Notebook Pack,Stationery,240.00,12.00,40,10
+P105,Insulated Steel Flask 1L,Home & Office,650.00,12.00,3,8
+P106,Laptop Backpack 15.6in,Accessories,1350.00,18.00,14,5
