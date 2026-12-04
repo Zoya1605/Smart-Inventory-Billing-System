@@ -14,6 +14,7 @@ A console-based retail inventory control and GST billing application built with 
 
 1. **Compile all Java source files:**
    ```bash
+   winget install EclipseAdoptium.Temurin.21.jdk
    cd Smart-Inventory-Billing-System
    mkdir -p out
    javac -d out src/*.java
