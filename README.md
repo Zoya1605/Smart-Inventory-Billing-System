@@ -9,21 +9,6 @@ A console-based retail inventory control and GST billing application built with 
 - **Automated GST Tax Invoicing:** Calculates item-wise base totals, proportional discounts, slab-wise GST (`12%` / `18%`), and exports formatted `.txt` receipts under `invoices/`.
 - **Persistent CSV Storage & Sales Audit Log:** Reads and updates `data/inventory.csv` automatically and appends every completed transaction to `data/daily_sales_log.csv`.
 
-## Project Structure
-
-```text
-Smart-Inventory-Billing-System/
-├── src/
-│   ├── Main.java               # Interactive CLI menu & user input validation
-│   ├── Product.java            # Encapsulated product model & CSV serialization
-│   ├── InvoiceItem.java        # Line-item base & GST tax calculations
-│   ├── Invoice.java            # Multi-item invoice builder & receipt formatter
-│   └── InventoryManager.java   # Collections-backed stock engine & File I/O persistence
-├── data/
-│   └── inventory.csv           # Pre-seeded product catalog & stock levels
-├── invoices/                   # Auto-generated customer GST invoice receipts
-└── README.md                   # Project documentation
-```
 
 ## How to Compile & Run
 
